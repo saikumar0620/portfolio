@@ -102,16 +102,17 @@ function ProjectCard({ project, isVisible, index }) {
           ))}
         </div>
 
-        <div className="flex flex-wrap items-center gap-6 pt-5 border-t border-[var(--border)]">
+        <div className="flex flex-wrap items-center gap-3 pt-5 border-t border-[var(--border)]">
           {liveUrl && (
             <a
               href={liveUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="group/link inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[var(--accent)] hover:opacity-80 transition-opacity"
+              className="group/link inline-flex items-center gap-2 px-4 py-2.5 bg-[var(--text-strong)] text-[var(--bg-primary)] hover:bg-[var(--accent)] text-[10px] font-bold uppercase tracking-widest transition-all duration-300 active:scale-95"
             >
-              <ExternalLink size={14} className="transition-transform duration-300 group-hover/link:translate-x-0.5 group-hover/link:-translate-y-0.5" />
-              Live Demo
+              <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" aria-hidden="true" />
+              <span>Live Demo</span>
+              <ExternalLink size={13} className="transition-transform duration-300 group-hover/link:translate-x-0.5 group-hover/link:-translate-y-0.5" />
             </a>
           )}
           {githubUrl && (
@@ -119,10 +120,10 @@ function ProjectCard({ project, isVisible, index }) {
               href={githubUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="group/link inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[var(--text-strong)] hover:text-[var(--accent)] transition-colors"
+              className="group/link inline-flex items-center gap-2 px-4 py-2.5 border border-[var(--border)] bg-[var(--bg-primary)]/40 text-[var(--text-strong)] hover:border-[var(--accent)] hover:text-[var(--accent)] text-[10px] font-bold uppercase tracking-widest transition-all duration-300 active:scale-95"
             >
-              <GithubIcon size={14} className="transition-transform duration-300 group-hover/link:scale-110" />
-              Source Code
+              <GithubIcon size={13} className="transition-transform duration-300 group-hover/link:scale-110" />
+              <span>Source Code</span>
             </a>
           )}
         </div>

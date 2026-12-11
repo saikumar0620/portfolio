@@ -119,12 +119,12 @@ export default function Hero() {
           <div className="lg:col-span-4 relative hidden lg:block">
             <div className={`relative max-w-[320px] ml-auto transition-all duration-1000 transform ${imgLoaded ? 'translate-x-0 opacity-100' : 'translate-x-12 opacity-0'}`}>
               <div className="accent-float translate-x-6 translate-y-6 opacity-20"></div>
-              <div className="img-frame grayscale hover:grayscale-0 transition-all duration-700 group">
+              <div className="img-frame aspect-[4/5] shadow-md transition-all duration-700 group">
                 <img
                   src="/profile.png"
                   alt="Saikumar Bammidi — Full-Stack & Frontend Developer"
                   onLoad={() => setImgLoaded(true)}
-                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                  className="w-full h-full object-cover object-top contrast-[1.03] saturate-[1.05] transition-transform duration-700 group-hover:scale-105"
                 />
               </div>
             </div>

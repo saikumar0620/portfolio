@@ -34,12 +34,12 @@ export default function About() {
           <aside className={`lg:col-span-4 lg:sticky lg:top-28 space-y-8 reveal ${isVisible ? 'reveal-visible' : ''}`}>
             <div className="relative group max-w-[300px] mx-auto lg:mx-0">
               <div className="accent-float translate-x-6 translate-y-6 opacity-20"></div>
-              <div className="img-frame grayscale hover:grayscale-0 group aspect-[4/5]">
+              <div className="img-frame shadow-md group aspect-[4/5]">
                 <img
                   src="/profile.png"
                   alt="Saikumar Bammidi"
                   onLoad={() => setImgLoaded(true)}
-                  className={`w-full h-full object-cover transition-all duration-1000 ${imgLoaded ? 'opacity-100 scale-100' : 'opacity-0 scale-110'}`}
+                  className={`w-full h-full object-cover object-top contrast-[1.03] saturate-[1.05] transition-all duration-700 group-hover:scale-105 ${imgLoaded ? 'opacity-100 scale-100' : 'opacity-0 scale-105'}`}
                 />
               </div>
             </div>
