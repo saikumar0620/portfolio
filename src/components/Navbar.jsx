@@ -75,7 +75,7 @@ export default function Navbar() {
             id="theme-toggle"
             onClick={toggleTheme}
             aria-label="Toggle theme"
-            className="p-2 text-[var(--text-faint)] hover:text-[var(--text-strong)] transition-colors"
+            className="p-2 text-[var(--text-faint)] hover:text-[var(--text-strong)] transition-all duration-300 hover:rotate-12 active:scale-90"
           >
             {isDark ? <Sun /> : <Moon />}
           </button>

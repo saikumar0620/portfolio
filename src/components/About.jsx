@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { personalInfo } from '../data/portfolioData';
+import { useScrollReveal } from '../hooks/useScrollReveal';
 import { Code2, Palette, Zap, Users, MapPin, Mail, Download } from 'lucide-react';
 
 const highlights = [
@@ -10,17 +11,19 @@ const highlights = [
 ];
 
 const stats = [
-  { number: '5+', label: 'Projects' },
+  { number: '3+', label: 'Live Projects' },
   { number: '15+', label: 'Technologies' },
   { number: '7.0', label: 'B.Tech CGPA' },
 ];
 
 export default function About() {
   const [imgLoaded, setImgLoaded] = useState(false);
+  const [sectionRef, isVisible] = useScrollReveal(0.1);
+
   return (
-    <section id="about" className="py-24 bg-[var(--bg-primary)]">
+    <section id="about" ref={sectionRef} className="py-24 bg-[var(--bg-primary)]">
       <div className="container mx-auto px-6">
-        <div className="section-header">
+        <div className={`section-header reveal ${isVisible ? 'reveal-visible' : ''}`}>
           <span className="section-header-comment">// About Me</span>
           <h2 className="section-header-title">Get To Know Me</h2>
           <div className="h-[1px] w-32 bg-[var(--accent)] opacity-20 mt-4" />
@@ -28,7 +31,7 @@ export default function About() {
 
         <div className="grid lg:grid-cols-12 gap-12 items-start">
           {/* Profile Sidebar */}
-          <aside className="lg:col-span-4 lg:sticky lg:top-28 space-y-8">
+          <aside className={`lg:col-span-4 lg:sticky lg:top-28 space-y-8 reveal ${isVisible ? 'reveal-visible' : ''}`}>
             <div className="relative group max-w-[300px] mx-auto lg:mx-0">
               <div className="accent-float translate-x-6 translate-y-6 opacity-20"></div>
               <div className="img-frame grayscale hover:grayscale-0 group aspect-[4/5]">
@@ -89,7 +92,7 @@ export default function About() {
               </p>
               <div className="grid grid-cols-2 sm:grid-cols-3 gap-6 pt-8 border-t border-[var(--border)]">
                 {stats.map(({ number, label }) => (
-                  <div key={label} className="bg-[var(--bg-secondary)] border border-[var(--border)] p-6 text-center">
+                  <div key={label} className="card-elevate bg-[var(--bg-secondary)] border border-[var(--border)] p-6 text-center">
                     <span className="block text-3xl font-bold text-[var(--accent)] tracking-tighter">
                       {number}
                     </span>
@@ -99,8 +102,12 @@ export default function About() {
               </div>
             </div>
             <div className="grid sm:grid-cols-2 gap-6">
-              {highlights.map(({ icon: Icon, title, desc }) => (
-                <div key={title} className="flex gap-6 p-8 bg-[var(--bg-secondary)] border border-[var(--border)] hover:border-[var(--accent)] transition-all duration-500 group">
+              {highlights.map(({ icon: Icon, title, desc }, index) => (
+                <div
+                  key={title}
+                  style={{ '--reveal-delay': `${index * 70}ms` }}
+                  className={`reveal ${isVisible ? 'reveal-visible' : ''} card-elevate flex gap-6 p-8 bg-[var(--bg-secondary)] border border-[var(--border)] group`}
+                >
                   <div className="mt-1 transition-transform group-hover:-translate-y-1">
                     <Icon size={24} className="text-[var(--accent)]" />
                   </div>

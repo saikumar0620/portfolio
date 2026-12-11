@@ -1,18 +1,22 @@
 import { useState } from 'react';
 import { projects } from '../data/portfolioData';
-import { ExternalLink } from 'lucide-react';
+import { useScrollReveal } from '../hooks/useScrollReveal';
+import { ExternalLink, CheckCircle2 } from 'lucide-react';
 import { GithubIcon } from './icons/SocialIcons';
 
 /**
  * Individual Project Card Component
  * Extracted for better readability and maintainability.
  */
-function ProjectCard({ project }) {
-  const { title, description, tech, githubUrl, liveUrl, featured, image } = project;
+function ProjectCard({ project, isVisible, index }) {
+  const { title, description, tech, highlights, githubUrl, liveUrl, featured, image } = project;
   const [imgError, setImgError] = useState(false);
 
   return (
-    <article className="group relative flex flex-col bg-[var(--bg-secondary)] border border-[var(--border)] transition-all duration-500 hover:border-[var(--accent)]">
+    <article
+      style={{ '--reveal-delay': `${index * 90}ms` }}
+      className={`reveal ${isVisible ? 'reveal-visible' : ''} card-elevate group relative flex flex-col bg-[var(--bg-secondary)] border border-[var(--border)]`}
+    >
       {/* Visual Header / Icon Area */}
       <div className="relative aspect-[16/10] bg-[var(--bg-primary)] flex items-center justify-center overflow-hidden border-b border-[var(--border)] group-hover:bg-[var(--bg-secondary)] transition-colors duration-700">
         <div className="blueprint-grid opacity-[0.04]" aria-hidden="true" />
@@ -72,19 +76,55 @@ function ProjectCard({ project }) {
           )}
         </div>
 
-        <p className="text-[var(--text-faint)] leading-relaxed mb-8 flex-1 font-light">
+        <p className="text-[var(--text-faint)] leading-relaxed mb-6 font-light">
           {description}
         </p>
 
-        <div className="flex flex-wrap gap-2 mt-auto">
+        {highlights?.length > 0 && (
+          <ul className="space-y-2 mb-6 flex-1">
+            {highlights.map((item, idx) => (
+              <li key={idx} className="flex items-start gap-2 text-xs text-[var(--text-faint)] font-light leading-relaxed">
+                <CheckCircle2 size={13} className="mt-0.5 text-[var(--accent)] shrink-0" />
+                <span>{item}</span>
+              </li>
+            ))}
+          </ul>
+        )}
+
+        <div className="flex flex-wrap gap-2 mt-auto mb-6">
           {tech.map((techName) => (
             <span
               key={techName}
-              className="text-[10px] font-bold uppercase tracking-wider text-[var(--text-faint)] px-3 py-1 bg-[var(--bg-primary)]/50 border border-[var(--border)]"
+              className="text-[10px] font-bold uppercase tracking-wider text-[var(--text-faint)] px-3 py-1 bg-[var(--bg-primary)]/50 border border-[var(--border)] transition-colors duration-200 hover:border-[var(--accent)] hover:text-[var(--text-strong)]"
             >
               {techName}
             </span>
           ))}
+        </div>
+
+        <div className="flex flex-wrap items-center gap-6 pt-5 border-t border-[var(--border)]">
+          {liveUrl && (
+            <a
+              href={liveUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group/link inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[var(--accent)] hover:opacity-80 transition-opacity"
+            >
+              <ExternalLink size={14} className="transition-transform duration-300 group-hover/link:translate-x-0.5 group-hover/link:-translate-y-0.5" />
+              Live Demo
+            </a>
+          )}
+          {githubUrl && (
+            <a
+              href={githubUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group/link inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[var(--text-strong)] hover:text-[var(--accent)] transition-colors"
+            >
+              <GithubIcon size={14} className="transition-transform duration-300 group-hover/link:scale-110" />
+              Source Code
+            </a>
+          )}
         </div>
       </div>
     </article>
@@ -92,18 +132,20 @@ function ProjectCard({ project }) {
 }
 
 export default function Projects() {
+  const [sectionRef, isVisible] = useScrollReveal(0.1);
+
   return (
-    <section id="projects" className="py-24 bg-[var(--bg-primary)]">
+    <section id="projects" ref={sectionRef} className="py-24 bg-[var(--bg-primary)]">
       <div className="container mx-auto px-6">
-        <header className="section-header">
+        <header className={`section-header reveal ${isVisible ? 'reveal-visible' : ''}`}>
           <span className="section-header-comment">// Projects</span>
           <h2 className="section-header-title">Featured Work</h2>
           <div className="h-[1px] w-32 bg-[var(--accent)] opacity-20 mt-4" />
         </header>
 
         <div className="grid md:grid-cols-2 gap-12">
-          {projects.map((project) => (
-            <ProjectCard key={project.id} project={project} />
+          {projects.map((project, index) => (
+            <ProjectCard key={project.id} project={project} isVisible={isVisible} index={index} />
           ))}
         </div>
       </div>

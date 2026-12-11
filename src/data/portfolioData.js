@@ -87,6 +87,11 @@ export const projects = [
     description:
       "A full-stack product inventory console powered by a FastAPI and SQLAlchemy REST API with PostgreSQL (Neon). Features CRUD operations, search, filtering, header-based pagination, atomic stock adjustments, bcrypt + JWT refresh token rotation, and a Cmd/Ctrl + K command bar.",
     tech: ["React", "Vite", "TypeScript", "Tailwind CSS", "Python", "FastAPI", "SQLAlchemy", "PostgreSQL"],
+    highlights: [
+      "RESTful FastAPI + SQLAlchemy API with header pagination (X-Total-Count) & atomic stock updates",
+      "bcrypt + JWT refresh token rotation with automatic silent refresh on 401 responses",
+      "Cmd/Ctrl + K command search bar, inline +/- stock controls & localStorage hydration",
+    ],
     image: "/catalog-flow.png",
     liveUrl: "https://catalog-flow-syiu.vercel.app/",
     githubUrl: "https://github.com/saikumar0620/CatalogFlow",
@@ -98,9 +103,14 @@ export const projects = [
     description:
       "An end-to-end room rental and flatmate discovery platform supporting verified roommate matching, real-time Socket.IO chat, shared expense rooms with 1-tap UPI/QR settlements, session-backed JWT auth with email OTP, and Leaflet maps.",
     tech: ["React.js", "Vite", "Tailwind CSS", "TanStack Query", "Zustand", "Node.js", "Express.js", "Socket.IO", "PostgreSQL", "Prisma ORM"],
+    highlights: [
+      "Real-time Socket.IO chat (typing indicators, unread counts) & 1-tap UPI/QR expense settlements",
+      "Session-backed JWT auth (HTTP-only cookies + DB tracking) & 6-digit email OTP verification",
+      "Route & vendor code splitting reduced main bundle from 649 kB to 146 kB",
+    ],
     image: "/roomie-finder.png",
     liveUrl: "https://roomie-finder-pi.vercel.app/",
-    githubUrl: "https://github.com/saikumar0620/Roomie-finds",
+    githubUrl: "https://github.com/saikumar0620/roomie-finder",
     featured: true,
   },
   {
@@ -109,6 +119,9 @@ export const projects = [
     description:
       "A sleek, interactive multi-step form featuring a dynamic progress indicator, smooth step transitions, and form validation. Designed for an optimal user experience.",
     tech: ["HTML", "CSS", "JavaScript"],
+    highlights: [
+      "Dynamic step progress indicator with smooth transitions and per-step validation",
+    ],
     image: "/multi-step-progressBar.png",
     liveUrl: "https://multi-step-form-with-progress-indic-beta.vercel.app/",
     githubUrl:
@@ -153,15 +166,35 @@ export const experience = [
   },
   {
     role: "Full-Stack & Frontend Developer",
-    type: "Projects & Certifications",
+    type: "Projects & Independent Engineering",
     period: "2024 - Present",
     description:
-      "Building responsive, production-ready web applications with React, TypeScript, Node.js, Express, FastAPI, and PostgreSQL.",
+      "Designing and shipping production-ready full-stack web applications with React, TypeScript, Node.js, Express, FastAPI, and PostgreSQL.",
     highlights: [
-      "MERN + DSA Full Stack Web Development — Student Tribe (DPIIT Recognized)",
-      "Web Development Certification — SkillUp Rise (ID: SKU-1762180557734-ESADE)",
-      "Programming in Python — SkillUp Rise (ID: SKU-1761582156449-L39HI)",
+      "Built and deployed full-stack apps with JWT auth, real-time Socket.IO, and relational DBs",
+      "Optimized frontend bundles via code splitting and responsive, mobile-first architecture",
     ],
+  },
+];
+
+export const certifications = [
+  {
+    title: "MERN + DSA Full Stack Web Development",
+    issuer: "Student Tribe (DPIIT Recognized)",
+    credentialId: "",
+    verifyUrl: "",
+  },
+  {
+    title: "Web Development Certification",
+    issuer: "SkillUp Rise",
+    credentialId: "SKU-1762180557734-ESADE",
+    verifyUrl: "",
+  },
+  {
+    title: "Programming in Python",
+    issuer: "SkillUp Rise",
+    credentialId: "SKU-1761582156449-L39HI",
+    verifyUrl: "",
   },
 ];
 
