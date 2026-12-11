@@ -12,7 +12,7 @@ export default function Footer() {
           </div>
 
           <div className="text-[10px] uppercase tracking-[0.2em] text-[var(--text-faint)] font-medium text-center">
-            © {currentYear} — Designed & Built with precision by B. Saikumar
+            © {currentYear} — Built by Saikumar Bammidi
           </div>
 
           <div className="flex gap-6 text-[10px] uppercase tracking-widest font-bold">

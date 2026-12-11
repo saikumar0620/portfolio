@@ -2,8 +2,8 @@ export const personalInfo = {
   name: "Saikumar Bammidi",
   firstName: "Saikumar",
   role: "Full-Stack & Frontend Developer",
-  tagline: "Building responsive, production-ready web apps with React, TypeScript, Node.js & FastAPI",
-  bio: `Full-Stack and Frontend Developer specializing in React.js, React Native, TypeScript, and modern JavaScript architectures, backed by Node.js, Express.js, Python, and FastAPI. I focus on building responsive web applications with resilient client-side state management, secure JWT authentication flows, and relational database design.`,
+  tagline: "I build fast, reliable web apps from front to back using React, TypeScript, Node.js, and FastAPI.",
+  bio: `I'm a full-stack and frontend developer based in Hyderabad. I work mostly with React, React Native, and TypeScript on the frontend, and Node.js, Express, Python, and FastAPI on the backend. I care about clean UI, solid state management, proper auth flows, and databases that hold up in real use.`,
   email: "sai06.bammidi@gmail.com",
   location: "Hyderabad, India",
   resumeUrl: "/resume_sai.pdf",
@@ -85,7 +85,7 @@ export const projects = [
     id: 5,
     title: "CatalogFlow",
     description:
-      "A full-stack product inventory console powered by a FastAPI and SQLAlchemy REST API with PostgreSQL (Neon). Features CRUD operations, search, filtering, header-based pagination, atomic stock adjustments, bcrypt + JWT refresh token rotation, and a Cmd/Ctrl + K command bar.",
+      "A product inventory dashboard built with React and a FastAPI + PostgreSQL backend. You can search, filter, sort, and update stock counts without race conditions, jump around with a Cmd/Ctrl + K command bar, and stay signed in safely with rotating JWT refresh tokens.",
     tech: ["React", "Vite", "TypeScript", "Tailwind CSS", "Python", "FastAPI", "SQLAlchemy", "PostgreSQL"],
     highlights: [
       "RESTful FastAPI + SQLAlchemy API with header pagination (X-Total-Count) & atomic stock updates",
@@ -101,7 +101,7 @@ export const projects = [
     id: 1,
     title: "Roomie Finder",
     description:
-      "An end-to-end room rental and flatmate discovery platform supporting verified roommate matching, real-time Socket.IO chat, shared expense rooms with 1-tap UPI/QR settlements, session-backed JWT auth with email OTP, and Leaflet maps.",
+      "A room rental and flatmate finder built for people looking for shared housing. It includes compatibility matching, live Socket.IO chat, shared expense rooms with 1-tap UPI/QR settlements, email OTP verification, and interactive Leaflet maps.",
     tech: ["React.js", "Vite", "Tailwind CSS", "TanStack Query", "Zustand", "Node.js", "Express.js", "Socket.IO", "PostgreSQL", "Prisma ORM"],
     highlights: [
       "Real-time Socket.IO chat (typing indicators, unread counts) & 1-tap UPI/QR expense settlements",
@@ -117,7 +117,7 @@ export const projects = [
     id: 2,
     title: "Multi-step Form",
     description:
-      "A sleek, interactive multi-step form featuring a dynamic progress indicator, smooth step transitions, and form validation. Designed for an optimal user experience.",
+      "A multi-step form with a live progress bar, step-by-step validation, and clean transitions so longer forms feel quick and easy to finish.",
     tech: ["HTML", "CSS", "JavaScript"],
     highlights: [
       "Dynamic step progress indicator with smooth transitions and per-step validation",
@@ -148,7 +148,7 @@ export const education = [
     institution: "Aditya Institute of Technology and Management, Tekkali",
     year: "2021 - 2025",
     description:
-      "Completed B.Tech in Mechanical Engineering while building full-stack and frontend web applications with React, TypeScript, Node.js, Python, and PostgreSQL.",
+      "Graduated in Mechanical Engineering while spending my free time learning web development and building full-stack projects with React, TypeScript, Node.js, and Python.",
   },
 ];
 
@@ -158,10 +158,10 @@ export const experience = [
     type: "Bharat Heavy Electricals Limited (BHEL) — Visakhapatnam, India",
     period: "June 2024 - July 2024",
     description:
-      "Evaluated industrial manufacturing workflows and strict quality compliance protocols across heavy engineering plant operations.",
+      "Worked on quality inspection and compliance checks across heavy manufacturing workflows at BHEL, documenting defects and helping track down what caused production delays.",
     highlights: [
-      "Systematically documented inspection findings across heavy engineering plant operations",
-      "Conducted root-cause variance analyses to resolve production bottlenecks and safety gaps",
+      "Documented inspection findings across heavy engineering plant operations",
+      "Analyzed root causes behind production bottlenecks and safety gaps",
     ],
   },
   {
@@ -169,10 +169,10 @@ export const experience = [
     type: "Projects & Independent Engineering",
     period: "2024 - Present",
     description:
-      "Designing and shipping production-ready full-stack web applications with React, TypeScript, Node.js, Express, FastAPI, and PostgreSQL.",
+      "Building and deploying full-stack web apps using React, TypeScript, Node.js, Express, FastAPI, and PostgreSQL.",
     highlights: [
-      "Built and deployed full-stack apps with JWT auth, real-time Socket.IO, and relational DBs",
-      "Optimized frontend bundles via code splitting and responsive, mobile-first architecture",
+      "Shipped full-stack apps with JWT auth, real-time Socket.IO, and relational databases",
+      "Cut frontend bundle sizes with code splitting and mobile-first layouts",
     ],
   },
 ];

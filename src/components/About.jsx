@@ -4,10 +4,10 @@ import { useScrollReveal } from '../hooks/useScrollReveal';
 import { Code2, Palette, Zap, Users, MapPin, Mail, Download } from 'lucide-react';
 
 const highlights = [
-  { icon: Code2, title: 'Clean Code', desc: 'Maintainable & scalable with modern best practices' },
-  { icon: Palette, title: 'UI/UX Focus', desc: 'Intuitive, beautiful interfaces users love' },
-  { icon: Zap, title: 'Performance', desc: 'Optimised for speed, accessibility & SEO' },
-  { icon: Users, title: 'Collaboration', desc: 'Strong teamwork with agile experience' },
+  { icon: Code2, title: 'Clean Code', desc: 'Readable code I can revisit months later without headaches' },
+  { icon: Palette, title: 'UI/UX Focus', desc: 'Interfaces that feel clear and natural on both desktop and mobile' },
+  { icon: Zap, title: 'Performance', desc: 'Smaller bundle sizes, fast loads, and accessible markup' },
+  { icon: Users, title: 'Collaboration', desc: 'Comfortable with Git workflows, reviews, and iterating fast' },
 ];
 
 const stats = [
@@ -79,16 +79,13 @@ export default function About() {
           <div className="lg:col-span-8 space-y-12">
             <div className="space-y-6">
               <h3 className="text-2xl font-bold text-[var(--text-strong)] tracking-tight">
-                My Professional Philosophy
+                How I Work
               </h3>
               <p className="text-lg text-[var(--text-faint)] leading-relaxed font-light">
                 {personalInfo.bio}
               </p>
               <p className="text-lg text-[var(--text-faint)] leading-relaxed font-light italic">
-                I believe great web engineering is a balance of{' '}
-                <span className="text-[var(--text-strong)] font-medium">aesthetics</span>,{' '}
-                <span className="text-[var(--text-strong)] font-medium">performance</span>, and{' '}
-                <span className="text-[var(--text-strong)] font-medium">reliability</span>.
+                Good software should feel effortless to use—clean on the surface, fast to load, and solid underneath.
               </p>
               <div className="grid grid-cols-2 sm:grid-cols-3 gap-6 pt-8 border-t border-[var(--border)]">
                 {stats.map(({ number, label }) => (

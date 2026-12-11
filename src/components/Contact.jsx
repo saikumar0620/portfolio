@@ -50,8 +50,8 @@ export default function Contact() {
         <div className={`grid lg:grid-cols-2 gap-16 items-start reveal ${isVisible ? 'reveal-visible' : ''}`}>
           <div>
             <p className="text-xl text-[var(--text-faint)] font-light leading-relaxed mb-8">
-              I'm always interested in hearing about new projects and opportunities.
-              Whether you have a question or just want to say hi, my inbox is open.
+              Looking for a frontend or full-stack developer, or have a project in mind?
+              Send me a message or reach out directly—I usually reply within a day.
             </p>
 
             <div className="inline-flex items-center gap-3 px-4 py-2.5 mb-8 bg-[var(--bg-secondary)] border border-[var(--border)] text-xs text-[var(--text-strong)]">
