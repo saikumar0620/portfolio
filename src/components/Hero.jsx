@@ -122,7 +122,7 @@ export default function Hero() {
               <div className="img-frame grayscale hover:grayscale-0 transition-all duration-700 group">
                 <img
                   src="/profile.png"
-                  alt="Saikumar Bammidi — Frontend Developer"
+                  alt="Saikumar Bammidi — Full-Stack & Frontend Developer"
                   onLoad={() => setImgLoaded(true)}
                   className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                 />

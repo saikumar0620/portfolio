@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { personalInfo } from '../data/portfolioData';
 import { useScrollReveal } from '../hooks/useScrollReveal';
-import { Mail, MessageSquare, ArrowRight, Copy, Check } from 'lucide-react';
+import { Mail, MessageSquare, ArrowRight, Copy, Check, MapPin } from 'lucide-react';
 import { GithubIcon, LinkedinIcon } from './icons/SocialIcons';
 
 export default function Contact() {
@@ -49,10 +49,17 @@ export default function Contact() {
 
         <div className={`grid lg:grid-cols-2 gap-16 items-start reveal ${isVisible ? 'reveal-visible' : ''}`}>
           <div>
-            <p className="text-xl text-[var(--text-faint)] font-light leading-relaxed mb-12">
+            <p className="text-xl text-[var(--text-faint)] font-light leading-relaxed mb-8">
               I'm always interested in hearing about new projects and opportunities.
               Whether you have a question or just want to say hi, my inbox is open.
             </p>
+
+            <div className="inline-flex items-center gap-3 px-4 py-2.5 mb-8 bg-[var(--bg-secondary)] border border-[var(--border)] text-xs text-[var(--text-strong)]">
+              <MapPin size={14} className="text-[var(--accent)] shrink-0" />
+              <span>{personalInfo.location}</span>
+              <span className="text-[var(--border)]">·</span>
+              <span className="text-[var(--accent)] font-semibold">Open to Full-Time & Remote</span>
+            </div>
 
             <div className="space-y-4">
               <div className="flex items-center gap-4 p-6 bg-[var(--bg-secondary)] border border-[var(--border)] group hover:border-[var(--accent)] transition-all duration-500">

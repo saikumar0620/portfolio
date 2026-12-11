@@ -133,6 +133,8 @@ function ProjectCard({ project, isVisible, index }) {
 
 export default function Projects() {
   const [sectionRef, isVisible] = useScrollReveal(0.1);
+  const featuredProjects = projects.filter((p) => p.featured);
+  const otherProjects = projects.filter((p) => !p.featured);
 
   return (
     <section id="projects" ref={sectionRef} className="py-24 bg-[var(--bg-primary)]">
@@ -144,10 +146,28 @@ export default function Projects() {
         </header>
 
         <div className="grid md:grid-cols-2 gap-12">
-          {projects.map((project, index) => (
+          {featuredProjects.map((project, index) => (
             <ProjectCard key={project.id} project={project} isVisible={isVisible} index={index} />
           ))}
         </div>
+
+        {otherProjects.length > 0 && (
+          <div className="mt-16 pt-12 border-t border-[var(--border)]">
+            <h3 className="text-xs font-bold uppercase tracking-[0.2em] text-[var(--text-faint)] mb-8">
+              Additional Frontend Work
+            </h3>
+            <div className="grid md:grid-cols-2 gap-8">
+              {otherProjects.map((project, index) => (
+                <ProjectCard
+                  key={project.id}
+                  project={project}
+                  isVisible={isVisible}
+                  index={featuredProjects.length + index}
+                />
+              ))}
+            </div>
+          </div>
+        )}
       </div>
     </section>
   );

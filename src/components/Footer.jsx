@@ -16,8 +16,22 @@ export default function Footer() {
           </div>
 
           <div className="flex gap-6 text-[10px] uppercase tracking-widest font-bold">
-            <a href={personalInfo.socials.github} className="text-[var(--text-faint)] hover:text-[var(--text-strong)] transition-colors">GitHub</a>
-            <a href={personalInfo.socials.linkedin} className="text-[var(--text-faint)] hover:text-[var(--text-strong)] transition-colors">LinkedIn</a>
+            <a
+              href={personalInfo.socials.github}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-[var(--text-faint)] hover:text-[var(--text-strong)] transition-colors"
+            >
+              GitHub
+            </a>
+            <a
+              href={personalInfo.socials.linkedin}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-[var(--text-faint)] hover:text-[var(--text-strong)] transition-colors"
+            >
+              LinkedIn
+            </a>
           </div>
         </div>
         <div className="mt-12 flex justify-center">

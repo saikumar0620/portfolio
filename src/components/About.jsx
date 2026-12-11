@@ -85,10 +85,10 @@ export default function About() {
                 {personalInfo.bio}
               </p>
               <p className="text-lg text-[var(--text-faint)] leading-relaxed font-light italic">
-                I believe great frontend development is a balance of{' '}
+                I believe great web engineering is a balance of{' '}
                 <span className="text-[var(--text-strong)] font-medium">aesthetics</span>,{' '}
                 <span className="text-[var(--text-strong)] font-medium">performance</span>, and{' '}
-                <span className="text-[var(--text-strong)] font-medium">usability</span>.
+                <span className="text-[var(--text-strong)] font-medium">reliability</span>.
               </p>
               <div className="grid grid-cols-2 sm:grid-cols-3 gap-6 pt-8 border-t border-[var(--border)]">
                 {stats.map(({ number, label }) => (

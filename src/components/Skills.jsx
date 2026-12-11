@@ -1,8 +1,14 @@
 import { skills } from '../data/portfolioData';
 import { useScrollReveal } from '../hooks/useScrollReveal';
 
+function getSkillTier(level) {
+  if (level >= 88) return 'Core Stack';
+  if (level >= 80) return 'Production';
+  return 'Working Knowledge';
+}
+
 function SkillCard({ skill, isVisible, index }) {
-  const { name, icon, description, level } = skill;
+  const { name, icon, description, level, category } = skill;
 
   return (
     <div
@@ -25,8 +31,8 @@ function SkillCard({ skill, isVisible, index }) {
 
       <div className="space-y-2">
         <div className="flex justify-between text-[10px] uppercase tracking-widest font-bold text-[var(--text-faint)]">
-          <span>Proficiency</span>
-          <span className="text-[var(--text-strong)] tabular-nums">{level}%</span>
+          <span>{category}</span>
+          <span className="text-[var(--text-strong)]">{getSkillTier(level)}</span>
         </div>
         <div className="h-[2px] w-full bg-[var(--border)] relative overflow-hidden">
           <div

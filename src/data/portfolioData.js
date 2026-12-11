@@ -126,7 +126,7 @@ export const projects = [
     liveUrl: "https://multi-step-form-with-progress-indic-beta.vercel.app/",
     githubUrl:
       "https://github.com/saikumar0620/Multi-step-Form-with-Progress-Indicator",
-    featured: true,
+    featured: false,
   },
   // {
   //   id: 3,
