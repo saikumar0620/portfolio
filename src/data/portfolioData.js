@@ -61,6 +61,17 @@ export const skills = [
 
 export const projects = [
   {
+    id: 5,
+    title: "CatalogFlow",
+    description:
+      "A full-stack product inventory dashboard for managing a product catalog and tracking stock. Pairs a React interface with a FastAPI REST API, PostgreSQL persistence, and JWT authentication.",
+    tech: ["React", "JavaScript", "CSS", "FastAPI", "Python", "PostgreSQL"],
+    image: "",
+    liveUrl: "https://catalog-flow-syiu.vercel.app/",
+    githubUrl: "https://github.com/saikumar0620/CatalogFlow",
+    featured: true,
+  },
+  {
     id: 1,
     title: "Roomie Finder",
     description:
@@ -100,7 +111,7 @@ export const projects = [
     description:
       "A full-featured task management application built with React. Includes functionality for adding, completing, and organizing daily tasks within a clean, modern interface.",
     tech: ["React", "JavaScript", "CSS"],
-    image: "/todo-app.png",
+    image: "",
     liveUrl: "",
     githubUrl: "https://github.com/saikumar0620/todo_App",
     featured: false,

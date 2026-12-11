@@ -20,9 +20,11 @@ export default function Hero() {
       return () => clearTimeout(pause);
     }
     if (!typing && i < 0) {
-      setRoleIdx((p) => (p + 1) % ROLES.length);
-      setTyping(true);
-      return;
+      const next = setTimeout(() => {
+        setRoleIdx((p) => (p + 1) % ROLES.length);
+        setTyping(true);
+      }, 0);
+      return () => clearTimeout(next);
     }
     const speed = typing ? 60 : 35;
     const t = setTimeout(() => {

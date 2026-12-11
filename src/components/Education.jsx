@@ -1,5 +1,5 @@
 import { education, experience } from '../data/portfolioData';
-import { GraduationCap, Briefcase, Calendar, CheckCircle2 } from 'lucide-react';
+import { GraduationCap, Briefcase, CheckCircle2 } from 'lucide-react';
 
 function EducationItem({ year, degree, field, institution, description }) {
   return (

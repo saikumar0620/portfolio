@@ -1,7 +1,6 @@
 import { useState } from 'react';
 import { personalInfo } from '../data/portfolioData';
 import { Code2, Palette, Zap, Users, MapPin, Mail, Download } from 'lucide-react';
-import { GithubIcon, LinkedinIcon } from './icons/SocialIcons';
 
 const highlights = [
   { icon: Code2, title: 'Clean Code', desc: 'Maintainable & scalable with modern best practices' },
@@ -100,7 +99,7 @@ export default function About() {
               </div>
             </div>
             <div className="grid sm:grid-cols-2 gap-6">
-              {highlights.map(({ icon: Icon, title, desc }, i) => (
+              {highlights.map(({ icon: Icon, title, desc }) => (
                 <div key={title} className="flex gap-6 p-8 bg-[var(--bg-secondary)] border border-[var(--border)] hover:border-[var(--accent)] transition-all duration-500 group">
                   <div className="mt-1 transition-transform group-hover:-translate-y-1">
                     <Icon size={24} className="text-[var(--accent)]" />
