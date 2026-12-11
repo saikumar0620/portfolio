@@ -19,7 +19,7 @@ export default defineConfig([
     },
   },
   {
-    files: ['**/*.config.js', 'src/tailwind.config.js'],
+    files: ['**/*.config.js'],
     languageOptions: {
       globals: globals.node,
     },
