@@ -3,7 +3,7 @@ import { personalInfo } from '../data/portfolioData';
 import { Mail, ArrowDown, Download } from 'lucide-react';
 import { GithubIcon, LinkedinIcon } from './icons/SocialIcons';
 
-const ROLES = ['Frontend Developer', 'React Specialist', 'UI Craftsman'];
+const ROLES = ['Full-Stack Developer', 'Frontend Developer', 'React & TypeScript Dev'];
 
 export default function Hero() {
   const [roleIdx, setRoleIdx] = useState(0);

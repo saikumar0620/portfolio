@@ -11,8 +11,8 @@ const highlights = [
 
 const stats = [
   { number: '5+', label: 'Projects' },
-  { number: '4+', label: 'Technologies' },
-  { number: 'Fresher', label: 'Experience' },
+  { number: '15+', label: 'Technologies' },
+  { number: '7.0', label: 'B.Tech CGPA' },
 ];
 
 export default function About() {

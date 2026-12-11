@@ -1,11 +1,11 @@
 export const personalInfo = {
   name: "Saikumar Bammidi",
   firstName: "Saikumar",
-  role: "Frontend Developer",
-  tagline: "Crafting pixel-perfect, performant web experiences",
-  bio: `I'm a passionate Frontend Developer who loves turning ideas into elegant, responsive, and user-friendly web applications. With a strong foundation in modern JavaScript and React, I focus on building interfaces that are not just functional, but delightful to use.`,
+  role: "Full-Stack & Frontend Developer",
+  tagline: "Building responsive, production-ready web apps with React, TypeScript, Node.js & FastAPI",
+  bio: `Full-Stack and Frontend Developer specializing in React.js, React Native, TypeScript, and modern JavaScript architectures, backed by Node.js, Express.js, Python, and FastAPI. I focus on building responsive web applications with resilient client-side state management, secure JWT authentication flows, and relational database design.`,
   email: "sai06.bammidi@gmail.com",
-  location: "India",
+  location: "Hyderabad, India",
   resumeUrl: "/resume_sai.pdf",
   socials: {
     github: "https://github.com/saikumar0620",
@@ -16,46 +16,67 @@ export const personalInfo = {
 
 export const skills = [
   {
-    name: "HTML5",
+    name: "React & React Native",
     level: 90,
-    icon: "🏗️",
-    category: "frontend",
-    description: "Semantic markup, accessibility, SEO",
-  },
-  {
-    name: "CSS3 / Tailwind",
-    level: 85,
-    icon: "🎨",
-    category: "frontend",
-    description: "Responsive design, animations, Tailwind CSS",
-  },
-  {
-    name: "JavaScript",
-    level: 85,
-    icon: "⚡",
-    category: "frontend",
-    description: "ES6+, DOM, async programming",
-  },
-  {
-    name: "React",
-    level: 80,
     icon: "⚛️",
     category: "frontend",
-    description: "Hooks, Context, component architecture",
+    description: "React.js, React Native, Vite, TanStack Query, Redux, Zustand",
   },
   {
-    name: "Git & GitHub",
-    level: 75,
+    name: "TypeScript & JavaScript",
+    level: 88,
+    icon: "⚡",
+    category: "frontend",
+    description: "TypeScript, ES6+, async workflows, client-side state",
+  },
+  {
+    name: "HTML5 & Tailwind CSS",
+    level: 90,
+    icon: "🎨",
+    category: "frontend",
+    description: "Semantic markup, CSS3, Tailwind CSS, responsive UI",
+  },
+  {
+    name: "Node.js & Express.js",
+    level: 82,
+    icon: "🟢",
+    category: "backend",
+    description: "REST APIs, Socket.IO, Prisma ORM, Brevo / Nodemailer",
+  },
+  {
+    name: "Python & FastAPI",
+    level: 80,
+    icon: "🐍",
+    category: "backend",
+    description: "FastAPI, SQLAlchemy 2.0, Pydantic, Swagger UI",
+  },
+  {
+    name: "PostgreSQL & Databases",
+    level: 80,
+    icon: "🗄️",
+    category: "backend",
+    description: "PostgreSQL (Neon), relational schema design, Appwrite",
+  },
+  {
+    name: "Auth & Security",
+    level: 84,
+    icon: "🔐",
+    category: "concepts",
+    description: "JWT auth, refresh token rotation, HTTP-only cookies, bcrypt",
+  },
+  {
+    name: "Git, GitHub & Tools",
+    level: 82,
     icon: "🔀",
     category: "tools",
-    description: "Version control, collaboration, CI/CD",
+    description: "Git, GitHub, Postman, Chrome DevTools, Vercel, Uvicorn",
   },
   {
-    name: "Responsive Design",
-    level: 88,
-    icon: "📱",
-    category: "frontend",
-    description: "Mobile-first, cross-browser compatibility",
+    name: "Performance & Architecture",
+    level: 86,
+    icon: "🏗️",
+    category: "concepts",
+    description: "Code splitting, clean architecture, mobile-first design",
   },
 ];
 
@@ -64,8 +85,8 @@ export const projects = [
     id: 5,
     title: "CatalogFlow",
     description:
-      "A full-stack product inventory dashboard for managing a product catalog and tracking stock. Pairs a React interface with a FastAPI REST API, PostgreSQL persistence, and JWT authentication.",
-    tech: ["React", "JavaScript", "CSS", "FastAPI", "Python", "PostgreSQL"],
+      "A full-stack product inventory console powered by a FastAPI and SQLAlchemy REST API with PostgreSQL (Neon). Features CRUD operations, search, filtering, header-based pagination, atomic stock adjustments, bcrypt + JWT refresh token rotation, and a Cmd/Ctrl + K command bar.",
+    tech: ["React", "Vite", "TypeScript", "Tailwind CSS", "Python", "FastAPI", "SQLAlchemy", "PostgreSQL"],
     image: "/catalog-flow.png",
     liveUrl: "https://catalog-flow-syiu.vercel.app/",
     githubUrl: "https://github.com/saikumar0620/CatalogFlow",
@@ -75,8 +96,8 @@ export const projects = [
     id: 1,
     title: "Roomie Finder",
     description:
-      "A roommate and shared-housing finder where you can browse room listings, check compatibility scores, save interests, and message potential roommates. Includes onboarding, user profiles, reviews, and listing creation.",
-    tech: ["React", "TypeScript", "Tailwind CSS", "TanStack Router", "TanStack Query", "Shadcn UI", "Vite"],
+      "An end-to-end room rental and flatmate discovery platform supporting verified roommate matching, real-time Socket.IO chat, shared expense rooms with 1-tap UPI/QR settlements, session-backed JWT auth with email OTP, and Leaflet maps.",
+    tech: ["React.js", "Vite", "Tailwind CSS", "TanStack Query", "Zustand", "Node.js", "Express.js", "Socket.IO", "PostgreSQL", "Prisma ORM"],
     image: "/roomie-finder.png",
     liveUrl: "https://roomie-finder-pi.vercel.app/",
     githubUrl: "https://github.com/saikumar0620/Roomie-finds",
@@ -105,44 +126,41 @@ export const projects = [
   //   githubUrl: "https://github.com/saikumar0620/wishes",
   //   featured: false,
   // },
-  {
-    id: 4,
-    title: "React Todo App",
-    description:
-      "A full-featured task management application built with React. Includes functionality for adding, completing, and organizing daily tasks within a clean, modern interface.",
-    tech: ["React", "JavaScript", "CSS"],
-    image: "",
-    liveUrl: "",
-    githubUrl: "https://github.com/saikumar0620/todo_App",
-    featured: false,
-  },
 ];
 
 export const education = [
   {
     degree: "Bachelor of Technology",
-    field: "Mechanical Engineering",
-    institution: "Aditya institiute of technology and management",
+    field: "Mechanical Engineering (CGPA: 7.0)",
+    institution: "Aditya Institute of Technology and Management, Tekkali",
     year: "2021 - 2025",
-    description: `Motivated and detail-oriented Web Developer with a strong foundation in HTML, CSS, JavaScript, and
-ReactJs. Eager to apply academic knowledge and hands-on skills to build responsive, user-friendly web
-applications. Passionate about continuous learning, clean code practices, and contributing to innovative
-projects.`,
+    description:
+      "Completed B.Tech in Mechanical Engineering while building full-stack and frontend web applications with React, TypeScript, Node.js, Python, and PostgreSQL.",
   },
 ];
 
 export const experience = [
   {
-    role: "Frontend Developer",
-    type: "Projects & Internships",
-    period: "Fresher",
+    role: "Quality Inspection Intern",
+    type: "Bharat Heavy Electricals Limited (BHEL) — Visakhapatnam, India",
+    period: "June 2024 - July 2024",
     description:
-      "Building responsive web applications using React and modern CSS. Focused on creating pixel-perfect UIs with smooth animations and optimal performance.",
+      "Evaluated industrial manufacturing workflows and strict quality compliance protocols across heavy engineering plant operations.",
     highlights: [
-      "Built 5+ responsive web applications using React & Tailwind CSS",
-      "Implemented dark/light theme systems with smooth transitions",
-      "Collaborated with teams using Git and agile methodologies",
-      "Focused on accessibility and cross-browser compatibility",
+      "Systematically documented inspection findings across heavy engineering plant operations",
+      "Conducted root-cause variance analyses to resolve production bottlenecks and safety gaps",
+    ],
+  },
+  {
+    role: "Full-Stack & Frontend Developer",
+    type: "Projects & Certifications",
+    period: "2024 - Present",
+    description:
+      "Building responsive, production-ready web applications with React, TypeScript, Node.js, Express, FastAPI, and PostgreSQL.",
+    highlights: [
+      "MERN + DSA Full Stack Web Development — Student Tribe (DPIIT Recognized)",
+      "Web Development Certification — SkillUp Rise (ID: SKU-1762180557734-ESADE)",
+      "Programming in Python — SkillUp Rise (ID: SKU-1761582156449-L39HI)",
     ],
   },
 ];
