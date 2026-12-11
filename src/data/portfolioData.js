@@ -66,7 +66,7 @@ export const projects = [
     description:
       "A full-stack product inventory dashboard for managing a product catalog and tracking stock. Pairs a React interface with a FastAPI REST API, PostgreSQL persistence, and JWT authentication.",
     tech: ["React", "JavaScript", "CSS", "FastAPI", "Python", "PostgreSQL"],
-    image: "",
+    image: "/catalog-flow.png",
     liveUrl: "https://catalog-flow-syiu.vercel.app/",
     githubUrl: "https://github.com/saikumar0620/CatalogFlow",
     featured: true,
@@ -75,8 +75,8 @@ export const projects = [
     id: 1,
     title: "Roomie Finder",
     description:
-      "A modern roommate discovery application featuring an intuitive UI, sophisticated interest-matching, and responsive design. Built to help users find their perfect living space seamlessly.",
-    tech: ["HTML", "CSS", "Tailwind CSS", "JavaScript", "React"],
+      "A roommate and shared-housing finder where you can browse room listings, check compatibility scores, save interests, and message potential roommates. Includes onboarding, user profiles, reviews, and listing creation.",
+    tech: ["React", "TypeScript", "Tailwind CSS", "TanStack Router", "TanStack Query", "Shadcn UI", "Vite"],
     image: "/roomie-finder.png",
     liveUrl: "https://roomie-finder-pi.vercel.app/",
     githubUrl: "https://github.com/saikumar0620/Roomie-finds",
